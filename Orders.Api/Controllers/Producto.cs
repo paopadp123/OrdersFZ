@@ -9,6 +9,7 @@ namespace Orders.Api.Controllers
     public class Producto : ControllerBase
     {
         // GET: api/<Producto>
+        
         [HttpGet]
         public IEnumerable<string> Get()
         {

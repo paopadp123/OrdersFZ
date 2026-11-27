@@ -4,7 +4,7 @@ using System.Text;
 
 namespace Orders.Domain
 {
-    internal class Enumos
+    internal class Enums
     {
     }
 }
